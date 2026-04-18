@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    background-color: hsl(221, 100%, 96%);
+    margin-top: 0px;
+    min-height: 100vh;
+  
+  }
+  .style01{
+    display: flex;
+    background-color: white;
+    width: 700px;
+    border-radius: 20px;
+   box-shadow: 15px 15px 30px rgba(0,0,0,0.05);
+   overflow: hidden;
+  
+  
+  }
+  .style02{
+    background: linear-gradient(to bottom,hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    width: 300px;
+    border-radius: 20px;
+   padding: 20px;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  }
+  .style04{
+    color:  hsl(221, 100%, 96%);
+    font-size: 20px;
+  }
+  .style05{
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1) 0%, hsla(241, 72%, 46%, 0) 100%);
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+         display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+   
+  }
+  .style06{
+  color: white;
+  font-size: 50px;
+  margin: 0;
+  }
+  .style07{
+    color: hsl(221, 100%, 96%);
+    font-weight:bold ;
+  margin: 0;
+  }
+  .style08{
+    color: white;
+    margin-top: 30px;
+  }
+  .style09{
+    color: hsl(221, 100%, 96%);
+   
+  } 
+
+    .style10 {
+      flex: 1; /* يأخذ النصف الثاني */
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+    }
+        .style10 {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+    }
+        .stat-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+        .reaction { background: hsla(0, 100%, 67%, 0.1); color: hsl(0, 100%, 67%); }
+    .memory   { background: hsla(39, 100%, 56%, 0.1); color: hsl(39, 100%, 56%); }
+    .verbal   { background: hsla(166, 100%, 37%, 0.1); color: hsl(166, 100%, 37%); }
+    .visual   { background: hsla(234, 85%, 45%, 0.1); color: hsl(234, 85%, 45%); }
+
+    .score { color: #8b8b8b; }
+    .score b { color: #303b5a; }
+
+      
+       .continue-btn {
+      background: #303b5a;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 30px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .continue-btn:hover {
+  background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  cursor: pointer;
+}
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<body>
+
+  <div class="style01">
+    
+    <!-- القسم البنفسجي -->
+    <section class="style02">
+      <h3 class="style04">Your Result</h3>
+      <div class="style05">
+        <h1 class="style06">76</h1>
+        <p class="style07">of 100</p>
+      </div>
+      <h2 class="style08">Great</h2>
+      <p class="style09">You scored higher than 65% of the people who have taken these tests.</p>
+    </section>
+
+    <!-- القسم الأبيض -->
+    <section class="style10">
+      <h3 class="style11">Summary</h3>
+      
+      <div class="stat-item reaction">
+        <span>⚡ Reaction</span>
+        <span class="score"><b>80</b> / 100</span>
+      </div>
+
+      <div class="stat-item memory">
+        <span>🧠 Memory</span>
+        <span class="score"><b>92</b> / 100</span>
+      </div>
+
+      <div class="stat-item verbal">
+        <span>💬 Verbal</span>
+        <span class="score"><b>61</b> / 100</span>
+      </div>
+
+      <div class="stat-item visual">
+        <span>👁️ Visual</span>
+        <span class="score"><b>73</b> / 100</span>
+      </div>
+
+      <button class="continue-btn">Continue</button>
+    </section>
+
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Esraa</a>.
+  </footer>
+</body>
+</html>
